@@ -4,7 +4,7 @@ import pandas as pd
 
 # Load the saved model and scaler
 try:
-    model = joblib.load('logistic_regression_model.pkl')
+    model = joblib.load('cls.sav')
     scaler = joblib.load('scaler.pkl')
 except FileNotFoundError:
     st.error("Model or scaler file not found. Please ensure 'logistic_regression_model.pkl' and 'scaler.pkl' are in the same directory.")
